@@ -9,3 +9,4 @@ howto_openclimlab_on_localhost_mld
 myst_orig.yml
 courseware_6030/data/*.nc
 courseware_6030/**/*-key.ipynb
+assignment-unit4-key.ipynb
