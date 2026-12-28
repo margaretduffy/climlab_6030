@@ -130,9 +130,7 @@ project:
             - file: courseware_6030/extra_lectures/surface-energy-balance.ipynb
             - file: courseware_6030/extra_lectures/land-ocean-contrast.ipynb
             - file: courseware_6030/extra_lectures/water-water-everywhere.ipynb
-    - file: about-assignments.md
     - file: glossary.md
-    - file: references.md
 
 site:
   options:
